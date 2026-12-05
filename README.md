@@ -12,7 +12,7 @@ A lightweight Windows utility built with Rust and native Win32 API.
 
 ## Download
 
-[Download latest release](https://github.com/hqkietsoft/keep-awake/releases/latest)
+[Download latest release](https://hqkietsoft.github.io/keep-awake/)
 
 ## System Requirements
 
